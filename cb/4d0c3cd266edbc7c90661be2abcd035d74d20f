@@ -1,0 +1,21 @@
+src/App.jsx
+  s_d808cad63bb91a::t_d9a65ea37aaefb 113-114
+src/App.css
+  s_d808cad63bb91a::t_25c21135760bd8 32-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cb4d0c3cd266edbc7c90661be2abcd035d74d20f",
+  "prompts": {},
+  "sessions": {
+    "s_d808cad63bb91a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "aabfc9e5-8441-4516-933e-1d667a3b36b3",
+        "model": "auto-smart"
+      },
+      "human_author": "“anjani_dubey” <“anjani.dubey@telekom-digital.com”>"
+    }
+  }
+}
