@@ -110,6 +110,8 @@ function App() {
           <strong>Merry Christmas</strong>
           {' · '}
           Happy New Year 2026 — Sahaay holiday desk is open
+          {' · '}
+          <span className="cicd-probe">CI/CD probe 1408</span>
         </div>
 
         <header className="header">

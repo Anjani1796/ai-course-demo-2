@@ -29,6 +29,20 @@
   font-family: "Fraunces", Georgia, serif;
 }
 
+.cicd-probe {
+  display: inline-block;
+  margin-left: 0.15rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #0c1a14;
+  background: linear-gradient(145deg, #f0d56a, var(--accent));
+  box-shadow: 0 0 16px rgba(232, 197, 71, 0.45);
+}
+
 @keyframes shimmer {
   0%,
   100% {
