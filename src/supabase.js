@@ -22,3 +22,23 @@ export async function logChatEvent({ sessionId, role, message, topic }) {
     console.error('[sahaay] chat_events insert failed:', error.message)
   }
 }
+
+/** Classmate feedback → public.classmate_feedback */
+export async function submitFeedback({ rating, comment, sampleTask }) {
+  if (!supabase) {
+    return {
+      ok: false,
+      error:
+        'Supabase is not configured. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY on Vercel, then redeploy.',
+    }
+  }
+
+  const { error } = await supabase.from('classmate_feedback').insert({
+    rating,
+    comment: comment || null,
+    sample_task: sampleTask || null,
+  })
+
+  if (error) return { ok: false, error: error.message }
+  return { ok: true }
+}

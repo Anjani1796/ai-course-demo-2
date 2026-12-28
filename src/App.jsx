@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import './App.css'
+import { Feedback } from './Feedback'
 import { isSupabaseConfigured, logChatEvent } from './supabase'
 
 const FAQS = [
@@ -131,8 +132,8 @@ function App() {
               Browse sample FAQs or try the chat below. Replies are canned demo
               data
               {isSupabaseConfigured
-                ? '; chat turns are logged to Supabase.'
-                : ' (add VITE_SUPABASE_* on Netlify to log chats).'}
+                ? '; chats and classmate feedback go to Supabase.'
+                : ' (add VITE_SUPABASE_* on Vercel to enable logging).'}
             </p>
           </section>
 
@@ -183,6 +184,8 @@ function App() {
               <button type="submit">Send</button>
             </form>
           </section>
+
+          <Feedback />
         </main>
 
         <footer className="footer">
